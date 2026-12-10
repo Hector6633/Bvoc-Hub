@@ -45,24 +45,24 @@
                 <a href="{% url "about" %}" class="nav-item nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}">About</a>
                 <div class="nav-item dropdown">
                     {% with current_url=request.resolver_match.url_name %}
-                    <a href="#" class="nav-link dropdown-toggle {% if current_url == 'sign_in' or current_url == 'sign_up' %}active{% endif %}" data-bs-toggle="dropdown">Clubs</a>
+                    <a href="#" class="nav-link dropdown-toggle {% if current_url == '' or current_url == '' %}active{% endif %}" data-bs-toggle="dropdown">Clubs</a>
                     {% endwith %}
                     <div class="dropdown-menu fade-down m-0">
-                        <a href="team.html" class="dropdown-item">IT Club</a>
-                        <a href="testimonial.html" class="dropdown-item">IQAC</a>
-                        <a href="404.html" class="dropdown-item">Space Rac</a>
+                        <a href="#" class="dropdown-item">IT Club</a>
+                        <a href="#" class="dropdown-item">IQAC</a>
+                        <a href="#" class="dropdown-item">Space Rac</a>
                     </div>
                 </div>
                 <div class="nav-item dropdown">
                     {% with current_url=request.resolver_match.url_name %}
-                    <a href="#" class="nav-link dropdown-toggle {% if current_url == 'sign_in' or current_url == 'sign_up' %}active{% endif %}" data-bs-toggle="dropdown">Programs & Events</a>
+                    <a href="#" class="nav-link dropdown-toggle {% if current_url == '' or current_url == '' %}active{% endif %}" data-bs-toggle="dropdown">Programs & Events</a>
                     {% endwith %}
                     <div class="dropdown-menu fade-down m-0">
-                        <a href="team.html" class="dropdown-item">IT Festival</a>
-                        <a href="testimonial.html" class="dropdown-item">Bug Hunting</a>
-                        <a href="404.html" class="dropdown-item">Capture The Flag</a>
-                        <a href="404.html" class="dropdown-item">Bvoc Fest</a>
-                        <a href="404.html" class="dropdown-item">Software Development & Testing</a>
+                        <a href="#" class="dropdown-item">IT Festival</a>
+                        <a href="#" class="dropdown-item">Bug Hunting</a>
+                        <a href="#" class="dropdown-item">Capture The Flag</a>
+                        <a href="#" class="dropdown-item">Bvoc Fest</a>
+                        <a href="#" class="dropdown-item">Software Development & Testing</a>
                     </div>
                 </div>
                 <div class="nav-item dropdown">
